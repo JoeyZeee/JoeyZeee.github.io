@@ -1,3 +1,4 @@
+
 project:
   type: website
 
@@ -14,11 +15,16 @@ website:
       - about.qmd
       - icon: github
         href: https://github.com/JoeyZeee
+      - text: "Follow"
+        icon: rss
+        href: index.xml
   page-footer: "© 2026 Joey"
   open-graph: true
   twitter-card: true
 
-  
+execute:
+  echo: true
+  output: true
 
 format:
   html:

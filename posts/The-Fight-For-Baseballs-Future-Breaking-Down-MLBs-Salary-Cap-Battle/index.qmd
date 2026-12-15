@@ -1,0 +1,312 @@
+---
+title: "The Fight for Baseball’s Future: Understanding MLB’s Salary Cap Battle"
+date: 2026-12-14
+categories: [Baseball Analytics, MLB, Baseball Economics]
+---
+
+![What would a salary cap actually change in Major League Baseball?](mlb-lockout-image.png){fig-alt="A baseball and bat wrapped in a chain and padlock" fig-align="center" width="100%"}
+
+## A Fight Over the Future of Baseball
+
+Baseball has always been a game of numbers. For decades, batting averages, home runs, ERA, and WAR have shaped how we evaluate players and teams. But behind those numbers on the field is another set of figures that could have just as much influence over the future of the sport: money.
+
+MLB’s collective bargaining agreement expired on December 1, 2026, and the owners have locked out the players. At the center of the standoff is a salary cap. Owners want a system that limits how much teams can spend on player salaries, while the players’ union has historically opposed a hard cap, arguing that it would restrict earning potential and fundamentally alter the way teams build their rosters.
+
+Underneath it all is a question of competitive balance. Should every team operate under the same financial limits, or should organizations have the freedom to spend what they believe it takes to compete?
+
+This is not a new argument, but the stakes are higher this time. The lockout is baseball’s second in five years, and a cap is the issue neither side seems willing to move on. For fans, the question is personal: does my team have a fair shot, and would a new system change that?
+
+So, would a salary cap actually make baseball more competitive?
+
+**Well, Joey Ran the Stats.**
+
+Using Python, 2026 payrolls, and 2026 team records, I wanted to investigate two questions.
+
+1. **The financial gap:** How far apart are MLB teams, and who would a cap and floor affect?
+2. **The payoff:** Does spending more money actually translate into winning more games?
+
+## 1. Understanding the Proposal
+
+MLB’s latest proposal includes a **\$258.2 million salary cap** and a **\$180.2 million salary floor**, beginning in 2028. Teams above the cap would need to cut payroll, while teams below the floor would need to add to it.
+
+This would be a major change. Under the Competitive Balance Tax (CBT), commonly called the luxury tax, teams pay penalties for exceeding spending thresholds, but nothing stops them from doing so. A hard cap would set a maximum that teams could not exceed.
+
+There is also an important distinction in how payroll is calculated. CBT payroll uses the average annual value of player contracts and includes player benefits, rather than simply adding up the salaries paid during a season. The proposal uses the same method, so I compare each team’s 2026 CBT payroll against the proposed \$258.2 million cap and \$180.2 million floor.
+
+The numbers have also moved during negotiations. MLB’s first offer in May was a \$245.3 million cap and a \$171.2 million floor starting in 2027. In November, the league raised both figures and pushed the start to 2028, which would leave 2027 without a cap.
+
+The cap is only one piece. The league’s plan also includes a 50/50 revenue split with players and shared local media money. The union has countered with ideas that avoid a cap, including raising the luxury tax threshold to \$300 million and taxing teams that spend too little.
+
+## 2. Measuring the Financial Gap
+
+### Building the Dataset
+
+I collected 2026 CBT payrolls for all 30 teams (Spotrac figures, compiled by Pro Baseball Business) along with each team’s regular-season record.
+
+```{python}
+#| eval: false
+
+import io
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Payroll: Spotrac figures via probaseballbusiness.com/money/payroll-vs-cap/
+# Records: MLB Stats API figures via mlbanalytic.com
+raw = """team,payroll,wins,losses
+Dodgers,433.1,100,62
+Mets,359.5,74,88
+Yankees,341.9,93,68
+Phillies,322.2,88,74
+Blue Jays,315.8,79,83
+Red Sox,271.2,87,75
+Cubs,269.2,89,73
+Padres,264.6,91,71
+Braves,257.5,94,68
+Astros,234.9,81,81
+Diamondbacks,234.4,86,76
+Tigers,234.3,76,86
+Giants,225.9,65,97
+Orioles,217.7,79,82
+Rangers,215.1,80,82
+Mariners,205.7,76,86
+Angels,194.8,62,100
+Royals,187.3,69,93
+Brewers,154.7,103,59
+Reds,150.7,75,87
+Athletics,144.6,64,98
+Pirates,139.3,82,80
+Rockies,139.2,58,104
+Twins,137.9,77,85
+Nationals,123.2,77,85
+White Sox,117.6,84,78
+Rays,113.2,98,64
+Cardinals,108.8,77,85
+Guardians,92.6,85,77
+Marlins,84.4,80,82"""
+
+df = pd.read_csv(io.StringIO(raw))
+```
+
+
+With the data ready, I calculated the basic shape of the league’s spending.
+
+```{python}
+#| eval: false
+
+spread = df["payroll"].max() - df["payroll"].min()
+print(df["payroll"].mean(), df["payroll"].median(), spread)
+```
+
+
+::: {style="margin: 2rem 0;"}
+| Measure | 2026 CBT Payroll |
+|:--|--:|
+| Highest (Dodgers) | \$433.1M |
+| Lowest (Marlins) | \$84.4M |
+| League Average | \$209.7M |
+| League Median | \$210.4M |
+| Highest minus Lowest | \$348.7M |
+:::
+
+The gap is enormous. The Dodgers’ payroll was more than five times the Marlins’. The difference between them, \$348.7 million, is larger than the entire payroll of every team except the Dodgers and Mets.
+
+The average and median are almost identical, which can make the league look balanced at first glance. They hide how far apart the ends are. Both sit comfortably between the proposed floor and cap, yet most teams do not. Altogether, the 30 teams carried about \$6.3 billion in CBT payroll, and the way that money is spread out is what this debate is about.
+
+## 3. Which Teams Would Be Most Affected?
+
+Next, I measured how far each team sits from the cap and the floor.
+
+```{python}
+#| eval: false
+
+FLOOR, CAP = 180.2, 258.2
+
+df["vs_cap"] = df["payroll"] - CAP
+df["vs_floor"] = df["payroll"] - FLOOR
+df["required_cut"] = df["vs_cap"].clip(lower=0)
+df["required_add"] = (-df["vs_floor"]).clip(lower=0)
+
+print(df["required_cut"].sum(), df["required_add"].sum())
+```
+
+
+::: {style="margin: 2.5rem 0; text-align: center;"}
+![2026 payrolls against the proposed salary cap and floor.](Fig1.png){fig-align="center" width="85%"}
+
+*Figure 1. 2026 CBT payrolls. Red teams are above the proposed cap, orange teams are below the floor.*
+:::
+
+
+Eight teams sit above the proposed cap, 12 fall below the floor, and only 10 are already in between. Here is every team:
+
+::: {style="margin: 2rem 0;"}
+| Team | 2026 Payroll | vs. Cap | vs. Floor |
+|:--|--:|--:|--:|
+| Dodgers | \$433.1M | +\$174.9M | +\$252.9M |
+| Mets | \$359.5M | +\$101.3M | +\$179.3M |
+| Yankees | \$341.9M | +\$83.7M | +\$161.7M |
+| Phillies | \$322.2M | +\$64.0M | +\$142.0M |
+| Blue Jays | \$315.8M | +\$57.6M | +\$135.6M |
+| Red Sox | \$271.2M | +\$13.0M | +\$91.0M |
+| Cubs | \$269.2M | +\$11.0M | +\$89.0M |
+| Padres | \$264.6M | +\$6.4M | +\$84.4M |
+| Braves | \$257.5M | −\$0.7M | +\$77.3M |
+| Astros | \$234.9M | −\$23.3M | +\$54.7M |
+| Diamondbacks | \$234.4M | −\$23.8M | +\$54.2M |
+| Tigers | \$234.3M | −\$23.9M | +\$54.1M |
+| Giants | \$225.9M | −\$32.3M | +\$45.7M |
+| Orioles | \$217.7M | −\$40.5M | +\$37.5M |
+| Rangers | \$215.1M | −\$43.1M | +\$34.9M |
+| Mariners | \$205.7M | −\$52.5M | +\$25.5M |
+| Angels | \$194.8M | −\$63.4M | +\$14.6M |
+| Royals | \$187.3M | −\$70.9M | +\$7.1M |
+| Brewers | \$154.7M | −\$103.5M | −\$25.5M |
+| Reds | \$150.7M | −\$107.5M | −\$29.5M |
+| Athletics | \$144.6M | −\$113.6M | −\$35.6M |
+| Pirates | \$139.3M | −\$118.9M | −\$40.9M |
+| Rockies | \$139.2M | −\$119.0M | −\$41.0M |
+| Twins | \$137.9M | −\$120.3M | −\$42.3M |
+| Nationals | \$123.2M | −\$135.0M | −\$57.0M |
+| White Sox | \$117.6M | −\$140.6M | −\$62.6M |
+| Rays | \$113.2M | −\$145.0M | −\$67.0M |
+| Cardinals | \$108.8M | −\$149.4M | −\$71.4M |
+| Guardians | \$92.6M | −\$165.6M | −\$87.6M |
+| Marlins | \$84.4M | −\$173.8M | −\$95.8M |
+:::
+
+
+A positive number means a team is above that line, and a negative number means it is below. The Dodgers would need to cut \$174.9 million, followed by the Mets (\$101.3 million) and Yankees (\$83.7 million). At the other end, the Marlins would need to add \$95.8 million and the Guardians \$87.6 million.
+
+Added together, the eight teams over the cap would have to shed about \$512 million, while the 12 under the floor would have to add about \$656 million.
+
+Those two totals are not equal. If every team moved just far enough to get inside the range, total payroll would rise by about \$144 million. That is a simple exercise rather than a forecast, since teams would not all stop exactly at the floor or cap. It does show why the floor matters as much as the cap: more teams would have to add money than cut it.
+
+## 4. Does Spending Actually Translate Into Winning?
+
+A cap only improves competitive balance if money is a big part of why teams win. To test that, I compared payroll with wins.
+
+```{python}
+#| eval: false
+
+r = df["payroll"].corr(df["wins"])
+slope, intercept = np.polyfit(df["payroll"], df["wins"], 1)
+
+df["expected_wins"] = slope * df["payroll"] + intercept
+df["wins_above_expected"] = df["wins"] - df["expected_wins"]
+```
+
+::: {style="margin: 2.5rem 0; text-align: center;"}
+![Scatterplot of 2026 payroll against wins.](Fig2.png){fig-align="center" width="85%"}
+
+*Figure 2. 2026 CBT payroll vs. regular-season wins, with a line of best fit.*
+:::
+
+
+The relationship is positive but weak. The correlation is 0.30, meaning payroll explains only about 9% of the differences in wins. On average, an extra \$100 million in payroll went with roughly 3.7 more wins.
+
+The most interesting teams are the ones far from the line.
+
+::: {style="margin: 2rem 0;"}
+| Team | Payroll | Wins | Wins vs. Expected |
+|:--|--:|--:|--:|
+| Brewers | \$154.7M | 103 | +24.1 |
+| Rays | \$113.2M | 98 | +20.6 |
+| Braves | \$257.5M | 94 | +11.2 |
+| Dodgers | \$433.1M | 100 | +10.7 |
+| Athletics | \$144.6M | 64 | −14.5 |
+| Giants | \$225.9M | 65 | −16.6 |
+| Angels | \$194.8M | 62 | −18.4 |
+| Rockies | \$139.2M | 58 | −20.3 |
+:::
+
+The Brewers and Rays won far more than their payrolls would predict. The Angels and Giants show the other side: spending above the floor guarantees nothing.
+
+Still, money did not hurt. Teams over the proposed cap averaged 87.6 wins, compared with 80.0 for teams under the floor and 76.8 for those in between.
+
+The playoffs tell a slightly different story than the correlation. Six of the eight teams above the proposed cap made the postseason, compared with four of the 12 teams below the floor and only two of the 10 in between. Spending may not explain most of the standings, but the biggest spenders still reached October far more often.
+
+Cost per win makes the contrast clear. The Rays paid about \$1.2 million in payroll for each win and the Brewers about \$1.5 million, while the Dodgers paid \$4.3 million and the Mets \$4.9 million.
+
+## 4. Is Baseball Already the King of Parity?
+
+A cap and floor would squeeze the gap between the highest and lowest payrolls from \$348.7 million to \$78 million. The big promise behind that squeeze is parity. So I looked at 25 years of champions to see how baseball stacks up against the three leagues that already have some form of cap.
+
+```{python}
+#| eval: false
+
+# champs: each league's champions, 2002-2026, oldest first
+for league, names in champs.items():
+    s = pd.Series(names.split(","))
+    print(league,
+          s.nunique(),                  # different champions
+          int((s == s.shift()).sum()))  # back-to-back titles
+```
+
+::: {style="margin: 2rem 0;"}
+| League | Seasons Won | Different Champions | Most Titles | Back-to-Back Titles |
+|:--|--:|--:|:--|--:|
+| MLB | 25 | 16 | Red Sox (4) | 1 |
+| NHL | 24 | 14 | Blackhawks, Lightning, Penguins (3) | 3 |
+| NFL | 25 | 13 | Patriots (6) | 2 |
+| NBA | 25 | 13 | Lakers, Spurs, Warriors (4) | 3 |
+:::
+
+::: {style="margin: 2.5rem 0; text-align: center;"}
+![Different champions in MLB, NFL, NBA and NHL from 2002 to 2026.](Fig3.png){fig-align="center" width="85%"}
+
+*Figure 3. Different champions in each league, 2002 to 2026. The NHL had no 2005 champion.*
+:::
+
+Baseball, the one league here without a cap, crowned the *most* different champions. It also had the fewest repeats: the only back-to-back winner was the Dodgers in 2024 and 2025. Then the 2026 Brewers won their first World Series ever, with a payroll below the proposed floor.
+
+The NFL has a hard cap and still gave us 25 years of the Patriots and then the Chiefs. Caps can spread out spending, but great quarterbacks and great front offices keep winning.
+
+## 5. Who Benefits and Who Loses?
+::: {style="margin: 2.5rem 0; text-align: center;"}
+![Tarik Skubal pitching for the Detroit Tigers.](Skubal.png){fig-align="center" width="60%"} 
+:::
+
+Start with Tarik Skubal. He agreed to a nine-year, \$450 million contract with the Mets this offseason. Under MLB’s proposal, the most he could have gotten was about \$214 million over five years. 
+
+So stars have the most obvious reason to hate this, but your average player has more to think about. The minimum salary would jump from \$780,000 to \$1 million, and the floor would force 12 teams to find more money to spend. The union still isn’t buying it, arguing that players as a group would end up with a smaller share than they get now.
+
+For the Dodgers and Mets, the days of solving a problem with a bigger check would be over. Fans of the Marlins and Guardians would finally see their owners forced to spend. I’d hold off on the parade, though. A team that *has* to add \$90 million by a deadline is a team that might hand a 34-year-old reliever a massive contract that everyone regrets come early June.
+
+## 6. What the Numbers Don’t Tell Us
+
+Take the 2026 Tigers. They outscored their opponents by 71 runs, spent $234.3 million, and still finished 76–86. On paper, that's a pretty expensive way to have a losing season. But payroll only tells part of the story. It doesn't account for injuries, games lost in the final innings, or the young player making close to the league minimum who suddenly becomes one of the best players on the roster. It also treats every dollar the same, whether it went toward a star who delivered or a big contract that never really worked out.
+
+And there's another wrinkle worth keeping in mind: these teams were built without a salary cap. Front offices weren't making decisions around a $258.2 million ceiling or a $180.2 million floor. If those rules change, the way teams approach roster construction will change with them. Some organizations might shift more money toward player development, others could get creative with contract structures, and a few will probably start looking for loopholes before the ink is dry.
+
+## Final Thoughts
+
+Behind the debate over fairness is a fight over revenue. MLB wants to split it 50/50 with the players and pair that split with a cap and floor. The union says players currently receive more than 55% and would end up with less. For owners, a cap limits their largest expense, and the floor is what they offer in return. Based on 2026 payrolls, getting every team inside the range would add about \$144 million in spending, but the long-term value depends on how those limits grow and what counts as revenue.
+
+Money on the field tells its own story. The Mets spent \$359.5 million and won 74 games. The Brewers spent \$204.8 million less, won 103, and then won the World Series. Still, six of the eight teams over the proposed cap made the playoffs, compared with four of the 12 under the floor. Money might not buy wins as reliably as some fans believe, but it does buy **room to be wrong**. The Dodgers can miss on an expensive contract and simply pay for another solution. A team spending a third as much may not get the same chance.
+
+That is why I would judge any deal by what it does for parity. Baseball already has a strong case here: 16 different teams won the World Series from 2002 to 2026, more than the number of champions in the NFL, NBA, or NHL over that stretch. A cap would rein in the biggest spenders, and a floor would push quiet owners to invest. Player development, scouting, and smart front-office decisions would still matter just as much. Baseball needs spending rules that give them a fair shot at doing it, and owners across the league who are willing to try.
+
+---
+
+## Sources & Appendix
+
+### Data & Sources
+
+- [Pro Baseball Business — Payroll vs. MLB’s proposed 2028 cap and floor](https://probaseballbusiness.com/money/payroll-vs-cap/) — 2026 CBT payrolls, via Spotrac
+- [MLBAnalytic — The 2026 MLB Regular Season, By the Numbers](https://mlbanalytic.com/articles/mlb-2026-season-so-far.html) — Team records and postseason qualifiers
+- [MLB.com — Without agreement on new CBA, MLB commences lockout](https://www.mlb.com/news/mlb-lockout-begins-december-2-2026) — Salary cap and floor proposal
+- [The Washington Post — MLB has locked out its players while they fight over a salary cap](https://www.washingtonpost.com/sports/mlb/2026/11/30/mlb-lockout-what-to-know/565f0a8a-ecad-11f1-9a60-dca748881cec_story.html) — Minimum salary and union position
+
+### Statistical Definitions
+
+- **CBT Payroll:** Player contracts counted at average annual value, plus player benefits.
+- **Salary Cap:** The maximum payroll a team could carry under the proposal.
+- **Salary Floor:** The minimum payroll a team would be required to carry.
+- **Correlation (r):** A measure from −1 to 1 of how closely two variables move together in a straight line.
+- **R²:** The share of the differences in wins that is explained by payroll.
+- **Wins vs. Expected:** Actual wins minus the wins predicted by the line of best fit.
+
+---
+
+*Joey Ran the Stats explores baseball through data, statistics, and analysis. The complete code accompanying this article is available on [GitHub](https://github.com/JoeyZeee/JRTS-2).*
