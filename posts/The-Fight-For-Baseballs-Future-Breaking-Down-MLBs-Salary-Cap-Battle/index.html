@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-12-14">
+
+<title>The Fight for Baseball’s Future: Understanding MLB’s Salary Cap Battle – Joey Ran the Stats</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../favicon.png" rel="icon" type="image/png">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-d31a0c91b01e363be7b7a36e602e2c70.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-60X7VHE19Q"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-60X7VHE19Q', { 'anonymize_ip': true});
+</script>
+
+
+<link rel="stylesheet" href="../../styles.css">
+<meta property="og:title" content="The Fight for Baseball’s Future: Understanding MLB’s Salary Cap Battle – Joey Ran the Stats">
+<meta property="og:description" content="">
+<meta property="og:image" content="https://joeyzeee.github.io/posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/mlb-lockout-image.png">
+<meta property="og:site_name" content="Joey Ran the Stats">
+<meta property="og:image:alt" content="A baseball and bat wrapped in a chain and padlock">
+<meta property="og:image:height" content="507">
+<meta property="og:image:width" content="900">
+<meta name="twitter:title" content="The Fight for Baseball’s Future: Understanding MLB’s Salary Cap Battle – Joey Ran the Stats">
+<meta name="twitter:description" content="">
+<meta name="twitter:image" content="https://joeyzeee.github.io/posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/mlb-lockout-image.png">
+<meta name="twitter:image:alt" content="A baseball and bat wrapped in a chain and padlock">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Joey Ran the Stats</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/JoeyZeee"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.xml"> <i class="bi bi-rss" role="img">
+</i> 
+<span class="menu-text">Follow</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">The Fight for Baseball’s Future: Understanding MLB’s Salary Cap Battle</h1>
+                                <div class="quarto-categories">
+                <div class="quarto-category">Baseball Analytics</div>
+                <div class="quarto-category">MLB</div>
+                <div class="quarto-category">Baseball Economics</div>
+              </div>
+                  </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      
+      <div>
+      <div class="quarto-title-meta-heading">Published</div>
+      <div class="quarto-title-meta-contents">
+        <p class="date">December 14, 2026</p>
+      </div>
+    </div>
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
+<a class="back-link" href="../../">← Back to all posts</a>
+
+
+
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="mlb-lockout-image.png" class="img-fluid figure-img" style="width:100.0%" alt="A baseball and bat wrapped in a chain and padlock"></p>
+<figcaption>What would a salary cap actually change in Major League Baseball?</figcaption>
+</figure>
+</div>
+<section id="a-fight-over-the-future-of-baseball" class="level2">
+<h2 class="anchored" data-anchor-id="a-fight-over-the-future-of-baseball">A Fight Over the Future of Baseball</h2>
+<p>Baseball has always been a game of numbers. For decades, batting averages, home runs, ERA, and WAR have shaped how we evaluate players and teams. But behind those numbers on the field is another set of figures that could have just as much influence over the future of the sport: money.</p>
+<p>MLB’s collective bargaining agreement expired on December 1, 2026, and the owners have locked out the players. At the center of the standoff is a salary cap. Owners want a system that limits how much teams can spend on player salaries, while the players’ union has historically opposed a hard cap, arguing that it would restrict earning potential and fundamentally alter the way teams build their rosters.</p>
+<p>Underneath it all is a question of competitive balance. Should every team operate under the same financial limits, or should organizations have the freedom to spend what they believe it takes to compete?</p>
+<p>This is not a new argument, but the stakes are higher this time. The lockout is baseball’s second in five years, and a cap is the issue neither side seems willing to move on. For fans, the question is personal: does my team have a fair shot, and would a new system change that?</p>
+<p>So, would a salary cap actually make baseball more competitive?</p>
+<p><strong>Well, Joey Ran the Stats.</strong></p>
+<p>Using Python, 2026 payrolls, and 2026 team records, I wanted to investigate two questions.</p>
+<ol type="1">
+<li><strong>The financial gap:</strong> How far apart are MLB teams, and who would a cap and floor affect?</li>
+<li><strong>The payoff:</strong> Does spending more money actually translate into winning more games?</li>
+</ol>
+</section>
+<section id="understanding-the-proposal" class="level2">
+<h2 class="anchored" data-anchor-id="understanding-the-proposal">1. Understanding the Proposal</h2>
+<p>MLB’s latest proposal includes a <strong>$258.2 million salary cap</strong> and a <strong>$180.2 million salary floor</strong>, beginning in 2028. Teams above the cap would need to cut payroll, while teams below the floor would need to add to it.</p>
+<p>This would be a major change. Under the Competitive Balance Tax (CBT), commonly called the luxury tax, teams pay penalties for exceeding spending thresholds, but nothing stops them from doing so. A hard cap would set a maximum that teams could not exceed.</p>
+<p>There is also an important distinction in how payroll is calculated. CBT payroll uses the average annual value of player contracts and includes player benefits, rather than simply adding up the salaries paid during a season. The proposal uses the same method, so I compare each team’s 2026 CBT payroll against the proposed $258.2 million cap and $180.2 million floor.</p>
+<p>The numbers have also moved during negotiations. MLB’s first offer in May was a $245.3 million cap and a $171.2 million floor starting in 2027. In November, the league raised both figures and pushed the start to 2028, which would leave 2027 without a cap.</p>
+<p>The cap is only one piece. The league’s plan also includes a 50/50 revenue split with players and shared local media money. The union has countered with ideas that avoid a cap, including raising the luxury tax threshold to $300 million and taxing teams that spend too little.</p>
+</section>
+<section id="measuring-the-financial-gap" class="level2">
+<h2 class="anchored" data-anchor-id="measuring-the-financial-gap">2. Measuring the Financial Gap</h2>
+<section id="building-the-dataset" class="level3">
+<h3 class="anchored" data-anchor-id="building-the-dataset">Building the Dataset</h3>
+<p>I collected 2026 CBT payrolls for all 30 teams (Spotrac figures, compiled by Pro Baseball Business) along with each team’s regular-season record.</p>
+<div id="14fcf956" class="cell" data-execution_count="1">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> io</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Payroll: Spotrac figures via probaseballbusiness.com/money/payroll-vs-cap/</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Records: MLB Stats API figures via mlbanalytic.com</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>raw <span class="op">=</span> <span class="st">"""team,payroll,wins,losses</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="st">Dodgers,433.1,100,62</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="st">Mets,359.5,74,88</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="st">Yankees,341.9,93,68</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="st">Phillies,322.2,88,74</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="st">Blue Jays,315.8,79,83</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="st">Red Sox,271.2,87,75</span></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="st">Cubs,269.2,89,73</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="st">Padres,264.6,91,71</span></span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="st">Braves,257.5,94,68</span></span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="st">Astros,234.9,81,81</span></span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a><span class="st">Diamondbacks,234.4,86,76</span></span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="st">Tigers,234.3,76,86</span></span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="st">Giants,225.9,65,97</span></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a><span class="st">Orioles,217.7,79,82</span></span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a><span class="st">Rangers,215.1,80,82</span></span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a><span class="st">Mariners,205.7,76,86</span></span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a><span class="st">Angels,194.8,62,100</span></span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a><span class="st">Royals,187.3,69,93</span></span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a><span class="st">Brewers,154.7,103,59</span></span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a><span class="st">Reds,150.7,75,87</span></span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a><span class="st">Athletics,144.6,64,98</span></span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a><span class="st">Pirates,139.3,82,80</span></span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a><span class="st">Rockies,139.2,58,104</span></span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a><span class="st">Twins,137.9,77,85</span></span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a><span class="st">Nationals,123.2,77,85</span></span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a><span class="st">White Sox,117.6,84,78</span></span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a><span class="st">Rays,113.2,98,64</span></span>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a><span class="st">Cardinals,108.8,77,85</span></span>
+<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a><span class="st">Guardians,92.6,85,77</span></span>
+<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a><span class="st">Marlins,84.4,80,82"""</span></span>
+<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.read_csv(io.StringIO(raw))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>With the data ready, I calculated the basic shape of the league’s spending.</p>
+<div id="d0bce128" class="cell" data-execution_count="2">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>spread <span class="op">=</span> df[<span class="st">"payroll"</span>].<span class="bu">max</span>() <span class="op">-</span> df[<span class="st">"payroll"</span>].<span class="bu">min</span>()</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(df[<span class="st">"payroll"</span>].mean(), df[<span class="st">"payroll"</span>].median(), spread)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div style="margin: 2rem 0;">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Measure</th>
+<th style="text-align: right;">2026 CBT Payroll</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Highest (Dodgers)</td>
+<td style="text-align: right;">$433.1M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Lowest (Marlins)</td>
+<td style="text-align: right;">$84.4M</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">League Average</td>
+<td style="text-align: right;">$209.7M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">League Median</td>
+<td style="text-align: right;">$210.4M</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Highest minus Lowest</td>
+<td style="text-align: right;">$348.7M</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The gap is enormous. The Dodgers’ payroll was more than five times the Marlins’. The difference between them, $348.7 million, is larger than the entire payroll of every team except the Dodgers and Mets.</p>
+<p>The average and median are almost identical, which can make the league look balanced at first glance. They hide how far apart the ends are. Both sit comfortably between the proposed floor and cap, yet most teams do not. Altogether, the 30 teams carried about $6.3 billion in CBT payroll, and the way that money is spread out is what this debate is about.</p>
+</section>
+</section>
+<section id="which-teams-would-be-most-affected" class="level2">
+<h2 class="anchored" data-anchor-id="which-teams-would-be-most-affected">3. Which Teams Would Be Most Affected?</h2>
+<p>Next, I measured how far each team sits from the cap and the floor.</p>
+<div id="066c5789" class="cell" data-execution_count="3">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>FLOOR, CAP <span class="op">=</span> <span class="fl">180.2</span>, <span class="fl">258.2</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"vs_cap"</span>] <span class="op">=</span> df[<span class="st">"payroll"</span>] <span class="op">-</span> CAP</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"vs_floor"</span>] <span class="op">=</span> df[<span class="st">"payroll"</span>] <span class="op">-</span> FLOOR</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"required_cut"</span>] <span class="op">=</span> df[<span class="st">"vs_cap"</span>].clip(lower<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"required_add"</span>] <span class="op">=</span> (<span class="op">-</span>df[<span class="st">"vs_floor"</span>]).clip(lower<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(df[<span class="st">"required_cut"</span>].<span class="bu">sum</span>(), df[<span class="st">"required_add"</span>].<span class="bu">sum</span>())</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div style="margin: 2.5rem 0; text-align: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="Fig1.png" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>2026 payrolls against the proposed salary cap and floor.</figcaption>
+</figure>
+</div>
+<p><em>Figure 1. 2026 CBT payrolls. Red teams are above the proposed cap, orange teams are below the floor.</em></p>
+</div>
+<p>Eight teams sit above the proposed cap, 12 fall below the floor, and only 10 are already in between. Here is every team:</p>
+<div style="margin: 2rem 0;">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Team</th>
+<th style="text-align: right;">2026 Payroll</th>
+<th style="text-align: right;">vs.&nbsp;Cap</th>
+<th style="text-align: right;">vs.&nbsp;Floor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Dodgers</td>
+<td style="text-align: right;">$433.1M</td>
+<td style="text-align: right;">+$174.9M</td>
+<td style="text-align: right;">+$252.9M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Mets</td>
+<td style="text-align: right;">$359.5M</td>
+<td style="text-align: right;">+$101.3M</td>
+<td style="text-align: right;">+$179.3M</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Yankees</td>
+<td style="text-align: right;">$341.9M</td>
+<td style="text-align: right;">+$83.7M</td>
+<td style="text-align: right;">+$161.7M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Phillies</td>
+<td style="text-align: right;">$322.2M</td>
+<td style="text-align: right;">+$64.0M</td>
+<td style="text-align: right;">+$142.0M</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Blue Jays</td>
+<td style="text-align: right;">$315.8M</td>
+<td style="text-align: right;">+$57.6M</td>
+<td style="text-align: right;">+$135.6M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Red Sox</td>
+<td style="text-align: right;">$271.2M</td>
+<td style="text-align: right;">+$13.0M</td>
+<td style="text-align: right;">+$91.0M</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Cubs</td>
+<td style="text-align: right;">$269.2M</td>
+<td style="text-align: right;">+$11.0M</td>
+<td style="text-align: right;">+$89.0M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Padres</td>
+<td style="text-align: right;">$264.6M</td>
+<td style="text-align: right;">+$6.4M</td>
+<td style="text-align: right;">+$84.4M</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Braves</td>
+<td style="text-align: right;">$257.5M</td>
+<td style="text-align: right;">−$0.7M</td>
+<td style="text-align: right;">+$77.3M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Astros</td>
+<td style="text-align: right;">$234.9M</td>
+<td style="text-align: right;">−$23.3M</td>
+<td style="text-align: right;">+$54.7M</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Diamondbacks</td>
+<td style="text-align: right;">$234.4M</td>
+<td style="text-align: right;">−$23.8M</td>
+<td style="text-align: right;">+$54.2M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Tigers</td>
+<td style="text-align: right;">$234.3M</td>
+<td style="text-align: right;">−$23.9M</td>
+<td style="text-align: right;">+$54.1M</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Giants</td>
+<td style="text-align: right;">$225.9M</td>
+<td style="text-align: right;">−$32.3M</td>
+<td style="text-align: right;">+$45.7M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Orioles</td>
+<td style="text-align: right;">$217.7M</td>
+<td style="text-align: right;">−$40.5M</td>
+<td style="text-align: right;">+$37.5M</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Rangers</td>
+<td style="text-align: right;">$215.1M</td>
+<td style="text-align: right;">−$43.1M</td>
+<td style="text-align: right;">+$34.9M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Mariners</td>
+<td style="text-align: right;">$205.7M</td>
+<td style="text-align: right;">−$52.5M</td>
+<td style="text-align: right;">+$25.5M</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Angels</td>
+<td style="text-align: right;">$194.8M</td>
+<td style="text-align: right;">−$63.4M</td>
+<td style="text-align: right;">+$14.6M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Royals</td>
+<td style="text-align: right;">$187.3M</td>
+<td style="text-align: right;">−$70.9M</td>
+<td style="text-align: right;">+$7.1M</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Brewers</td>
+<td style="text-align: right;">$154.7M</td>
+<td style="text-align: right;">−$103.5M</td>
+<td style="text-align: right;">−$25.5M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Reds</td>
+<td style="text-align: right;">$150.7M</td>
+<td style="text-align: right;">−$107.5M</td>
+<td style="text-align: right;">−$29.5M</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Athletics</td>
+<td style="text-align: right;">$144.6M</td>
+<td style="text-align: right;">−$113.6M</td>
+<td style="text-align: right;">−$35.6M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pirates</td>
+<td style="text-align: right;">$139.3M</td>
+<td style="text-align: right;">−$118.9M</td>
+<td style="text-align: right;">−$40.9M</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Rockies</td>
+<td style="text-align: right;">$139.2M</td>
+<td style="text-align: right;">−$119.0M</td>
+<td style="text-align: right;">−$41.0M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Twins</td>
+<td style="text-align: right;">$137.9M</td>
+<td style="text-align: right;">−$120.3M</td>
+<td style="text-align: right;">−$42.3M</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nationals</td>
+<td style="text-align: right;">$123.2M</td>
+<td style="text-align: right;">−$135.0M</td>
+<td style="text-align: right;">−$57.0M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">White Sox</td>
+<td style="text-align: right;">$117.6M</td>
+<td style="text-align: right;">−$140.6M</td>
+<td style="text-align: right;">−$62.6M</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Rays</td>
+<td style="text-align: right;">$113.2M</td>
+<td style="text-align: right;">−$145.0M</td>
+<td style="text-align: right;">−$67.0M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Cardinals</td>
+<td style="text-align: right;">$108.8M</td>
+<td style="text-align: right;">−$149.4M</td>
+<td style="text-align: right;">−$71.4M</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Guardians</td>
+<td style="text-align: right;">$92.6M</td>
+<td style="text-align: right;">−$165.6M</td>
+<td style="text-align: right;">−$87.6M</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Marlins</td>
+<td style="text-align: right;">$84.4M</td>
+<td style="text-align: right;">−$173.8M</td>
+<td style="text-align: right;">−$95.8M</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>A positive number means a team is above that line, and a negative number means it is below. The Dodgers would need to cut $174.9 million, followed by the Mets ($101.3 million) and Yankees ($83.7 million). At the other end, the Marlins would need to add $95.8 million and the Guardians $87.6 million.</p>
+<p>Added together, the eight teams over the cap would have to shed about $512 million, while the 12 under the floor would have to add about $656 million.</p>
+<p>Those two totals are not equal. If every team moved just far enough to get inside the range, total payroll would rise by about $144 million. That is a simple exercise rather than a forecast, since teams would not all stop exactly at the floor or cap. It does show why the floor matters as much as the cap: more teams would have to add money than cut it.</p>
+</section>
+<section id="does-spending-actually-translate-into-winning" class="level2">
+<h2 class="anchored" data-anchor-id="does-spending-actually-translate-into-winning">4. Does Spending Actually Translate Into Winning?</h2>
+<p>A cap only improves competitive balance if money is a big part of why teams win. To test that, I compared payroll with wins.</p>
+<div id="d644919d" class="cell" data-execution_count="4">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>r <span class="op">=</span> df[<span class="st">"payroll"</span>].corr(df[<span class="st">"wins"</span>])</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>slope, intercept <span class="op">=</span> np.polyfit(df[<span class="st">"payroll"</span>], df[<span class="st">"wins"</span>], <span class="dv">1</span>)</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"expected_wins"</span>] <span class="op">=</span> slope <span class="op">*</span> df[<span class="st">"payroll"</span>] <span class="op">+</span> intercept</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"wins_above_expected"</span>] <span class="op">=</span> df[<span class="st">"wins"</span>] <span class="op">-</span> df[<span class="st">"expected_wins"</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div style="margin: 2.5rem 0; text-align: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="Fig2.png" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Scatterplot of 2026 payroll against wins.</figcaption>
+</figure>
+</div>
+<p><em>Figure 2. 2026 CBT payroll vs.&nbsp;regular-season wins, with a line of best fit.</em></p>
+</div>
+<p>The relationship is positive but weak. The correlation is 0.30, meaning payroll explains only about 9% of the differences in wins. On average, an extra $100 million in payroll went with roughly 3.7 more wins.</p>
+<p>The most interesting teams are the ones far from the line.</p>
+<div style="margin: 2rem 0;">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Team</th>
+<th style="text-align: right;">Payroll</th>
+<th style="text-align: right;">Wins</th>
+<th style="text-align: right;">Wins vs.&nbsp;Expected</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Brewers</td>
+<td style="text-align: right;">$154.7M</td>
+<td style="text-align: right;">103</td>
+<td style="text-align: right;">+24.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Rays</td>
+<td style="text-align: right;">$113.2M</td>
+<td style="text-align: right;">98</td>
+<td style="text-align: right;">+20.6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Braves</td>
+<td style="text-align: right;">$257.5M</td>
+<td style="text-align: right;">94</td>
+<td style="text-align: right;">+11.2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Dodgers</td>
+<td style="text-align: right;">$433.1M</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">+10.7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Athletics</td>
+<td style="text-align: right;">$144.6M</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">−14.5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Giants</td>
+<td style="text-align: right;">$225.9M</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">−16.6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Angels</td>
+<td style="text-align: right;">$194.8M</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">−18.4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Rockies</td>
+<td style="text-align: right;">$139.2M</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">−20.3</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The Brewers and Rays won far more than their payrolls would predict. The Angels and Giants show the other side: spending above the floor guarantees nothing.</p>
+<p>Still, money did not hurt. Teams over the proposed cap averaged 87.6 wins, compared with 80.0 for teams under the floor and 76.8 for those in between.</p>
+<p>The playoffs tell a slightly different story than the correlation. Six of the eight teams above the proposed cap made the postseason, compared with four of the 12 teams below the floor and only two of the 10 in between. Spending may not explain most of the standings, but the biggest spenders still reached October far more often.</p>
+<p>Cost per win makes the contrast clear. The Rays paid about $1.2 million in payroll for each win and the Brewers about $1.5 million, while the Dodgers paid $4.3 million and the Mets $4.9 million.</p>
+</section>
+<section id="is-baseball-already-the-king-of-parity" class="level2">
+<h2 class="anchored" data-anchor-id="is-baseball-already-the-king-of-parity">4. Is Baseball Already the King of Parity?</h2>
+<p>A cap and floor would squeeze the gap between the highest and lowest payrolls from $348.7 million to $78 million. The big promise behind that squeeze is parity. So I looked at 25 years of champions to see how baseball stacks up against the three leagues that already have some form of cap.</p>
+<div id="9cac0446" class="cell" data-execution_count="5">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># champs: each league's champions, 2002-2026, oldest first</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> league, names <span class="kw">in</span> champs.items():</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    s <span class="op">=</span> pd.Series(names.split(<span class="st">","</span>))</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(league,</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>          s.nunique(),                  <span class="co"># different champions</span></span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>          <span class="bu">int</span>((s <span class="op">==</span> s.shift()).<span class="bu">sum</span>()))  <span class="co"># back-to-back titles</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div style="margin: 2rem 0;">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">League</th>
+<th style="text-align: right;">Seasons Won</th>
+<th style="text-align: right;">Different Champions</th>
+<th style="text-align: left;">Most Titles</th>
+<th style="text-align: right;">Back-to-Back Titles</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">MLB</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: left;">Red Sox (4)</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">NHL</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: left;">Blackhawks, Lightning, Penguins (3)</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">NFL</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: left;">Patriots (6)</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">NBA</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: left;">Lakers, Spurs, Warriors (4)</td>
+<td style="text-align: right;">3</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="margin: 2.5rem 0; text-align: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="Fig3.png" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Different champions in MLB, NFL, NBA and NHL from 2002 to 2026.</figcaption>
+</figure>
+</div>
+<p><em>Figure 3. Different champions in each league, 2002 to 2026. The NHL had no 2005 champion.</em></p>
+</div>
+<p>Baseball, the one league here without a cap, crowned the <em>most</em> different champions. It also had the fewest repeats: the only back-to-back winner was the Dodgers in 2024 and 2025. Then the 2026 Brewers won their first World Series ever, with a payroll below the proposed floor.</p>
+<p>The NFL has a hard cap and still gave us 25 years of the Patriots and then the Chiefs. Caps can spread out spending, but great quarterbacks and great front offices keep winning.</p>
+</section>
+<section id="who-benefits-and-who-loses" class="level2">
+<h2 class="anchored" data-anchor-id="who-benefits-and-who-loses">5. Who Benefits and Who Loses?</h2>
+<div style="margin: 2.5rem 0; text-align: center;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="Skubal.png" class="img-fluid figure-img" style="width:60.0%"></p>
+<figcaption>Tarik Skubal pitching for the Detroit Tigers.</figcaption>
+</figure>
+</div>
+</div>
+<p>Start with Tarik Skubal. He agreed to a nine-year, $450 million contract with the Mets this offseason. Under MLB’s proposal, the most he could have gotten was about $214 million over five years.</p>
+<p>So stars have the most obvious reason to hate this, but your average player has more to think about. The minimum salary would jump from $780,000 to $1 million, and the floor would force 12 teams to find more money to spend. The union still isn’t buying it, arguing that players as a group would end up with a smaller share than they get now.</p>
+<p>For the Dodgers and Mets, the days of solving a problem with a bigger check would be over. Fans of the Marlins and Guardians would finally see their owners forced to spend. I’d hold off on the parade, though. A team that <em>has</em> to add $90 million by a deadline is a team that might hand a 34-year-old reliever a massive contract that everyone regrets come early June.</p>
+</section>
+<section id="what-the-numbers-dont-tell-us" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-numbers-dont-tell-us">6. What the Numbers Don’t Tell Us</h2>
+<p>Take the 2026 Tigers. They outscored their opponents by 71 runs, spent $234.3 million, and still finished 76–86. On paper, that’s a pretty expensive way to have a losing season. But payroll only tells part of the story. It doesn’t account for injuries, games lost in the final innings, or the young player making close to the league minimum who suddenly becomes one of the best players on the roster. It also treats every dollar the same, whether it went toward a star who delivered or a big contract that never really worked out.</p>
+<p>And there’s another wrinkle worth keeping in mind: these teams were built without a salary cap. Front offices weren’t making decisions around a $258.2 million ceiling or a $180.2 million floor. If those rules change, the way teams approach roster construction will change with them. Some organizations might shift more money toward player development, others could get creative with contract structures, and a few will probably start looking for loopholes before the ink is dry.</p>
+</section>
+<section id="final-thoughts" class="level2">
+<h2 class="anchored" data-anchor-id="final-thoughts">Final Thoughts</h2>
+<p>Behind the debate over fairness is a fight over revenue. MLB wants to split it 50/50 with the players and pair that split with a cap and floor. The union says players currently receive more than 55% and would end up with less. For owners, a cap limits their largest expense, and the floor is what they offer in return. Based on 2026 payrolls, getting every team inside the range would add about $144 million in spending, but the long-term value depends on how those limits grow and what counts as revenue.</p>
+<p>Money on the field tells its own story. The Mets spent $359.5 million and won 74 games. The Brewers spent $204.8 million less, won 103, and then won the World Series. Still, six of the eight teams over the proposed cap made the playoffs, compared with four of the 12 under the floor. Money might not buy wins as reliably as some fans believe, but it does buy <strong>room to be wrong</strong>. The Dodgers can miss on an expensive contract and simply pay for another solution. A team spending a third as much may not get the same chance.</p>
+<p>That is why I would judge any deal by what it does for parity. Baseball already has a strong case here: 16 different teams won the World Series from 2002 to 2026, more than the number of champions in the NFL, NBA, or NHL over that stretch. A cap would rein in the biggest spenders, and a floor would push quiet owners to invest. Player development, scouting, and smart front-office decisions would still matter just as much. Baseball needs spending rules that give them a fair shot at doing it, and owners across the league who are willing to try.</p>
+<hr>
+</section>
+<section id="sources-appendix" class="level2">
+<h2 class="anchored" data-anchor-id="sources-appendix">Sources &amp; Appendix</h2>
+<section id="data-sources" class="level3">
+<h3 class="anchored" data-anchor-id="data-sources">Data &amp; Sources</h3>
+<ul>
+<li><a href="https://probaseballbusiness.com/money/payroll-vs-cap/">Pro Baseball Business — Payroll vs.&nbsp;MLB’s proposed 2028 cap and floor</a> — 2026 CBT payrolls, via Spotrac</li>
+<li><a href="https://mlbanalytic.com/articles/mlb-2026-season-so-far.html">MLBAnalytic — The 2026 MLB Regular Season, By the Numbers</a> — Team records and postseason qualifiers</li>
+<li><a href="https://www.mlb.com/news/mlb-lockout-begins-december-2-2026">MLB.com — Without agreement on new CBA, MLB commences lockout</a> — Salary cap and floor proposal</li>
+<li><a href="https://www.washingtonpost.com/sports/mlb/2026/11/30/mlb-lockout-what-to-know/565f0a8a-ecad-11f1-9a60-dca748881cec_story.html">The Washington Post — MLB has locked out its players while they fight over a salary cap</a> — Minimum salary and union position</li>
+</ul>
+</section>
+<section id="statistical-definitions" class="level3">
+<h3 class="anchored" data-anchor-id="statistical-definitions">Statistical Definitions</h3>
+<ul>
+<li><strong>CBT Payroll:</strong> Player contracts counted at average annual value, plus player benefits.</li>
+<li><strong>Salary Cap:</strong> The maximum payroll a team could carry under the proposal.</li>
+<li><strong>Salary Floor:</strong> The minimum payroll a team would be required to carry.</li>
+<li><strong>Correlation (r):</strong> A measure from −1 to 1 of how closely two variables move together in a straight line.</li>
+<li><strong>R²:</strong> The share of the differences in wins that is explained by payroll.</li>
+<li><strong>Wins vs.&nbsp;Expected:</strong> Actual wins minus the wins predicted by the line of best fit.</li>
+</ul>
+<hr>
+<p><em>Joey Ran the Stats explores baseball through data, statistics, and analysis. The complete code accompanying this article is available on <a href="https://github.com/JoeyZeee/JRTS-2">GitHub</a>.</em></p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/joeyzeee\.github\.io");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<input type="hidden" id="giscus-base-theme" value="light">
+<input type="hidden" id="giscus-alt-theme" value="dark">
+<script>
+  function loadGiscus() {
+    // Function to get the theme based on body class
+    const getTheme = () => {
+      let baseTheme = document.getElementById('giscus-base-theme').value;
+      let altTheme = document.getElementById('giscus-alt-theme').value;
+      return document.body.classList.contains('quarto-dark') ? altTheme : baseTheme;
+    };
+    const script = document.createElement("script");
+    script.src = "https://giscus.app/client.js";
+    script.async = true;
+    script.dataset.repo = "JoeyZeee/JoeyZeee.github.io";
+    script.dataset.repoId = "R_kgDOOfu_tw";
+    script.dataset.category = "General";
+    script.dataset.categoryId = "DIC_kwDOOfu_t84DLod3";
+    script.dataset.mapping = "title";
+    script.dataset.reactionsEnabled = "1";
+    script.dataset.emitMetadata = "0";
+    script.dataset.inputPosition = "top";
+    script.dataset.theme = getTheme();
+    script.dataset.lang = "en";
+    script.crossOrigin = "anonymous";
+    // Append the script to the desired div instead of at the end of the body
+    document.getElementById("quarto-content").appendChild(script);
+  }
+  loadGiscus();
+</script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 Joey</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const progress = document.createElement("div");
+  progress.id = "reading-progress";
+  document.body.appendChild(progress);
+
+  function updateProgress() {
+    const scrollable =
+      document.documentElement.scrollHeight - window.innerHeight;
+
+    const percentage = scrollable > 0
+      ? window.scrollY / scrollable
+      : 0;
+
+    progress.style.width = `${percentage * 100}%`;
+  }
+
+  window.addEventListener("scroll", updateProgress, {
+    passive: true
+  });
+
+  window.addEventListener("resize", updateProgress);
+  updateProgress();
+});
+</script>
+
+
+
+
+</body></html>

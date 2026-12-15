@@ -7,6 +7,34 @@
     "text": "Hi, I’m Joey! I’m a freshman at Northwestern studying Applied Math and Mathematical Methods in the Social Sciences (MMSS).\nI’m on the Student R&D Team for Northwestern Baseball, and I’m a lifelong Cubs fan. I’m just getting formally started in baseball analytics, and this blog is how I plan to practice in public.\nAll my code is on GitHub, so you can check my work :)"
   },
   {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome!",
+    "section": "",
+    "text": "← Back to all posts"
+  },
+  {
+    "objectID": "posts/welcome/index.html#about-the-blog",
+    "href": "posts/welcome/index.html#about-the-blog",
+    "title": "Welcome!",
+    "section": "About the Blog",
+    "text": "About the Blog\nJoey Ran the Stats is a blog about the beautiful game of baseball and the numbers behind it.\nI’m Joey, a freshman at Northwestern studying math, and I’m starting this to get more practice working with real baseball data and to write about anything interesting I find.\nI hope to publish at least once a month. As a full-time college student, the schedule might not always be consistent, but I’ll share new work whenever I can."
+  },
+  {
+    "objectID": "posts/welcome/index.html#what-to-expect",
+    "href": "posts/welcome/index.html#what-to-expect",
+    "title": "Welcome!",
+    "section": "What to Expect",
+    "text": "What to Expect\nYou can expect to find a mix of:\n\nBaseball analytics and player evaluation\nNew statistical models and data visualizations\nIntriguing findings from real baseball data\nSelect projects from the Northwestern Student R&D Team"
+  },
+  {
+    "objectID": "posts/welcome/index.html#follow-along",
+    "href": "posts/welcome/index.html#follow-along",
+    "title": "Welcome!",
+    "section": "Follow Along",
+    "text": "Follow Along\nThe code for everything I write will be available on GitHub, so you can explore the models and reproduce my results yourself.\nMore to come soon. Stay tuned!"
+  },
+  {
     "objectID": "posts/Inside-Pete-Crow-Armstrongs-MVP-Transformation/index.html",
     "href": "posts/Inside-Pete-Crow-Armstrongs-MVP-Transformation/index.html",
     "title": "Inside Pete Crow-Armstrong’s MVP Transformation",
@@ -63,38 +91,87 @@
     "text": "Sources & Appendix\n\nData & Sources\n\nBaseball Savant — Statcast pitch-level data\nBaseball Savant — Pete Crow-Armstrong — Player Statcast profile\nMLB.com — Is PCA back? Why red-hot May could be sign of more good things to come — May performance and approach changes\nThe Wall Street Journal — The Risky Mechanical Overhaul That Built a Baseball MVP — Mechanical adjustments\nBleed Cubbie Blue - Pete Crow-Armstrong’s surge could have been created by something very simple - Date of mechanical adjustments\n\n\n\nStatistical Definitions\n\nChase Rate: Percentage of pitches outside the strike zone at which the hitter swings.\nIn-Zone Swing Rate: Percentage of pitches inside the strike zone at which the hitter swings.\nWhiff Rate: Percentage of swings that result in a swing and miss.\nwOBA: Weighted On-Base Average, measuring offensive production by assigning different values to different outcomes.\nxwOBA: Expected Weighted On-Base Average, estimating offensive production based primarily on quality of contact.\nExit Velocity: Speed of the baseball immediately after contact.\nBarrel Rate: Percentage of batted balls classified as barrels by Statcast.\n\n\nJoey Ran the Stats explores baseball through data, statistics, and analysis. The complete code accompanying this article is available on GitHub."
   },
   {
-    "objectID": "posts/welcome/index.html",
-    "href": "posts/welcome/index.html",
-    "title": "Welcome!",
+    "objectID": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html",
+    "href": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html",
+    "title": "The Fight for Baseball’s Future: Understanding MLB’s Salary Cap Battle",
     "section": "",
     "text": "← Back to all posts"
   },
   {
-    "objectID": "posts/welcome/index.html#about-the-blog",
-    "href": "posts/welcome/index.html#about-the-blog",
-    "title": "Welcome!",
-    "section": "About the Blog",
-    "text": "About the Blog\nJoey Ran the Stats is a blog about the beautiful game of baseball and the numbers behind it.\nI’m Joey, a freshman at Northwestern studying math, and I’m starting this to get more practice working with real baseball data and to write about anything interesting I find.\nI hope to publish at least once a month. As a full-time college student, the schedule might not always be consistent, but I’ll share new work whenever I can."
+    "objectID": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#a-fight-over-the-future-of-baseball",
+    "href": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#a-fight-over-the-future-of-baseball",
+    "title": "The Fight for Baseball’s Future: Understanding MLB’s Salary Cap Battle",
+    "section": "A Fight Over the Future of Baseball",
+    "text": "A Fight Over the Future of Baseball\nBaseball has always been a game of numbers. For decades, batting averages, home runs, ERA, and WAR have shaped how we evaluate players and teams. But behind those numbers on the field is another set of figures that could have just as much influence over the future of the sport: money.\nMLB’s collective bargaining agreement expired on December 1, 2026, and the owners have locked out the players. At the center of the standoff is a salary cap. Owners want a system that limits how much teams can spend on player salaries, while the players’ union has historically opposed a hard cap, arguing that it would restrict earning potential and fundamentally alter the way teams build their rosters.\nUnderneath it all is a question of competitive balance. Should every team operate under the same financial limits, or should organizations have the freedom to spend what they believe it takes to compete?\nThis is not a new argument, but the stakes are higher this time. The lockout is baseball’s second in five years, and a cap is the issue neither side seems willing to move on. For fans, the question is personal: does my team have a fair shot, and would a new system change that?\nSo, would a salary cap actually make baseball more competitive?\nWell, Joey Ran the Stats.\nUsing Python, 2026 payrolls, and 2026 team records, I wanted to investigate two questions.\n\nThe financial gap: How far apart are MLB teams, and who would a cap and floor affect?\nThe payoff: Does spending more money actually translate into winning more games?"
   },
   {
-    "objectID": "posts/welcome/index.html#what-to-expect",
-    "href": "posts/welcome/index.html#what-to-expect",
-    "title": "Welcome!",
-    "section": "What to Expect",
-    "text": "What to Expect\nYou can expect to find a mix of:\n\nBaseball analytics and player evaluation\nNew statistical models and data visualizations\nIntriguing findings from real baseball data\nSelect projects from the Northwestern Student R&D Team"
+    "objectID": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#understanding-the-proposal",
+    "href": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#understanding-the-proposal",
+    "title": "The Fight for Baseball’s Future: Understanding MLB’s Salary Cap Battle",
+    "section": "1. Understanding the Proposal",
+    "text": "1. Understanding the Proposal\nMLB’s latest proposal includes a $258.2 million salary cap and a $180.2 million salary floor, beginning in 2028. Teams above the cap would need to cut payroll, while teams below the floor would need to add to it.\nThis would be a major change. Under the Competitive Balance Tax (CBT), commonly called the luxury tax, teams pay penalties for exceeding spending thresholds, but nothing stops them from doing so. A hard cap would set a maximum that teams could not exceed.\nThere is also an important distinction in how payroll is calculated. CBT payroll uses the average annual value of player contracts and includes player benefits, rather than simply adding up the salaries paid during a season. The proposal uses the same method, so I compare each team’s 2026 CBT payroll against the proposed $258.2 million cap and $180.2 million floor.\nThe numbers have also moved during negotiations. MLB’s first offer in May was a $245.3 million cap and a $171.2 million floor starting in 2027. In November, the league raised both figures and pushed the start to 2028, which would leave 2027 without a cap.\nThe cap is only one piece. The league’s plan also includes a 50/50 revenue split with players and shared local media money. The union has countered with ideas that avoid a cap, including raising the luxury tax threshold to $300 million and taxing teams that spend too little."
   },
   {
-    "objectID": "posts/welcome/index.html#follow-along",
-    "href": "posts/welcome/index.html#follow-along",
-    "title": "Welcome!",
-    "section": "Follow Along",
-    "text": "Follow Along\nThe code for everything I write will be available on GitHub, so you can explore the models and reproduce my results yourself.\nMore to come soon. Stay tuned!"
+    "objectID": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#measuring-the-financial-gap",
+    "href": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#measuring-the-financial-gap",
+    "title": "The Fight for Baseball’s Future: Understanding MLB’s Salary Cap Battle",
+    "section": "2. Measuring the Financial Gap",
+    "text": "2. Measuring the Financial Gap\n\nBuilding the Dataset\nI collected 2026 CBT payrolls for all 30 teams (Spotrac figures, compiled by Pro Baseball Business) along with each team’s regular-season record.\n\nimport io\nimport numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\n\n# Payroll: Spotrac figures via probaseballbusiness.com/money/payroll-vs-cap/\n# Records: MLB Stats API figures via mlbanalytic.com\nraw = \"\"\"team,payroll,wins,losses\nDodgers,433.1,100,62\nMets,359.5,74,88\nYankees,341.9,93,68\nPhillies,322.2,88,74\nBlue Jays,315.8,79,83\nRed Sox,271.2,87,75\nCubs,269.2,89,73\nPadres,264.6,91,71\nBraves,257.5,94,68\nAstros,234.9,81,81\nDiamondbacks,234.4,86,76\nTigers,234.3,76,86\nGiants,225.9,65,97\nOrioles,217.7,79,82\nRangers,215.1,80,82\nMariners,205.7,76,86\nAngels,194.8,62,100\nRoyals,187.3,69,93\nBrewers,154.7,103,59\nReds,150.7,75,87\nAthletics,144.6,64,98\nPirates,139.3,82,80\nRockies,139.2,58,104\nTwins,137.9,77,85\nNationals,123.2,77,85\nWhite Sox,117.6,84,78\nRays,113.2,98,64\nCardinals,108.8,77,85\nGuardians,92.6,85,77\nMarlins,84.4,80,82\"\"\"\n\ndf = pd.read_csv(io.StringIO(raw))\n\nWith the data ready, I calculated the basic shape of the league’s spending.\n\nspread = df[\"payroll\"].max() - df[\"payroll\"].min()\nprint(df[\"payroll\"].mean(), df[\"payroll\"].median(), spread)\n\n\n\n\n\nMeasure\n2026 CBT Payroll\n\n\n\n\nHighest (Dodgers)\n$433.1M\n\n\nLowest (Marlins)\n$84.4M\n\n\nLeague Average\n$209.7M\n\n\nLeague Median\n$210.4M\n\n\nHighest minus Lowest\n$348.7M\n\n\n\n\nThe gap is enormous. The Dodgers’ payroll was more than five times the Marlins’. The difference between them, $348.7 million, is larger than the entire payroll of every team except the Dodgers and Mets.\nThe average and median are almost identical, which can make the league look balanced at first glance. They hide how far apart the ends are. Both sit comfortably between the proposed floor and cap, yet most teams do not. Altogether, the 30 teams carried about $6.3 billion in CBT payroll, and the way that money is spread out is what this debate is about."
+  },
+  {
+    "objectID": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#which-teams-would-be-most-affected",
+    "href": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#which-teams-would-be-most-affected",
+    "title": "The Fight for Baseball’s Future: Understanding MLB’s Salary Cap Battle",
+    "section": "3. Which Teams Would Be Most Affected?",
+    "text": "3. Which Teams Would Be Most Affected?\nNext, I measured how far each team sits from the cap and the floor.\n\nFLOOR, CAP = 180.2, 258.2\n\ndf[\"vs_cap\"] = df[\"payroll\"] - CAP\ndf[\"vs_floor\"] = df[\"payroll\"] - FLOOR\ndf[\"required_cut\"] = df[\"vs_cap\"].clip(lower=0)\ndf[\"required_add\"] = (-df[\"vs_floor\"]).clip(lower=0)\n\nprint(df[\"required_cut\"].sum(), df[\"required_add\"].sum())\n\n\n\n\n\n2026 payrolls against the proposed salary cap and floor.\n\n\nFigure 1. 2026 CBT payrolls. Red teams are above the proposed cap, orange teams are below the floor.\n\nEight teams sit above the proposed cap, 12 fall below the floor, and only 10 are already in between. Here is every team:\n\n\n\n\nTeam\n2026 Payroll\nvs. Cap\nvs. Floor\n\n\n\n\nDodgers\n$433.1M\n+$174.9M\n+$252.9M\n\n\nMets\n$359.5M\n+$101.3M\n+$179.3M\n\n\nYankees\n$341.9M\n+$83.7M\n+$161.7M\n\n\nPhillies\n$322.2M\n+$64.0M\n+$142.0M\n\n\nBlue Jays\n$315.8M\n+$57.6M\n+$135.6M\n\n\nRed Sox\n$271.2M\n+$13.0M\n+$91.0M\n\n\nCubs\n$269.2M\n+$11.0M\n+$89.0M\n\n\nPadres\n$264.6M\n+$6.4M\n+$84.4M\n\n\nBraves\n$257.5M\n−$0.7M\n+$77.3M\n\n\nAstros\n$234.9M\n−$23.3M\n+$54.7M\n\n\nDiamondbacks\n$234.4M\n−$23.8M\n+$54.2M\n\n\nTigers\n$234.3M\n−$23.9M\n+$54.1M\n\n\nGiants\n$225.9M\n−$32.3M\n+$45.7M\n\n\nOrioles\n$217.7M\n−$40.5M\n+$37.5M\n\n\nRangers\n$215.1M\n−$43.1M\n+$34.9M\n\n\nMariners\n$205.7M\n−$52.5M\n+$25.5M\n\n\nAngels\n$194.8M\n−$63.4M\n+$14.6M\n\n\nRoyals\n$187.3M\n−$70.9M\n+$7.1M\n\n\nBrewers\n$154.7M\n−$103.5M\n−$25.5M\n\n\nReds\n$150.7M\n−$107.5M\n−$29.5M\n\n\nAthletics\n$144.6M\n−$113.6M\n−$35.6M\n\n\nPirates\n$139.3M\n−$118.9M\n−$40.9M\n\n\nRockies\n$139.2M\n−$119.0M\n−$41.0M\n\n\nTwins\n$137.9M\n−$120.3M\n−$42.3M\n\n\nNationals\n$123.2M\n−$135.0M\n−$57.0M\n\n\nWhite Sox\n$117.6M\n−$140.6M\n−$62.6M\n\n\nRays\n$113.2M\n−$145.0M\n−$67.0M\n\n\nCardinals\n$108.8M\n−$149.4M\n−$71.4M\n\n\nGuardians\n$92.6M\n−$165.6M\n−$87.6M\n\n\nMarlins\n$84.4M\n−$173.8M\n−$95.8M\n\n\n\n\nA positive number means a team is above that line, and a negative number means it is below. The Dodgers would need to cut $174.9 million, followed by the Mets ($101.3 million) and Yankees ($83.7 million). At the other end, the Marlins would need to add $95.8 million and the Guardians $87.6 million.\nAdded together, the eight teams over the cap would have to shed about $512 million, while the 12 under the floor would have to add about $656 million.\nThose two totals are not equal. If every team moved just far enough to get inside the range, total payroll would rise by about $144 million. That is a simple exercise rather than a forecast, since teams would not all stop exactly at the floor or cap. It does show why the floor matters as much as the cap: more teams would have to add money than cut it."
+  },
+  {
+    "objectID": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#does-spending-actually-translate-into-winning",
+    "href": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#does-spending-actually-translate-into-winning",
+    "title": "The Fight for Baseball’s Future: Understanding MLB’s Salary Cap Battle",
+    "section": "4. Does Spending Actually Translate Into Winning?",
+    "text": "4. Does Spending Actually Translate Into Winning?\nA cap only improves competitive balance if money is a big part of why teams win. To test that, I compared payroll with wins.\n\nr = df[\"payroll\"].corr(df[\"wins\"])\nslope, intercept = np.polyfit(df[\"payroll\"], df[\"wins\"], 1)\n\ndf[\"expected_wins\"] = slope * df[\"payroll\"] + intercept\ndf[\"wins_above_expected\"] = df[\"wins\"] - df[\"expected_wins\"]\n\n\n\n\n\nScatterplot of 2026 payroll against wins.\n\n\nFigure 2. 2026 CBT payroll vs. regular-season wins, with a line of best fit.\n\nThe relationship is positive but weak. The correlation is 0.30, meaning payroll explains only about 9% of the differences in wins. On average, an extra $100 million in payroll went with roughly 3.7 more wins.\nThe most interesting teams are the ones far from the line.\n\n\n\n\nTeam\nPayroll\nWins\nWins vs. Expected\n\n\n\n\nBrewers\n$154.7M\n103\n+24.1\n\n\nRays\n$113.2M\n98\n+20.6\n\n\nBraves\n$257.5M\n94\n+11.2\n\n\nDodgers\n$433.1M\n100\n+10.7\n\n\nAthletics\n$144.6M\n64\n−14.5\n\n\nGiants\n$225.9M\n65\n−16.6\n\n\nAngels\n$194.8M\n62\n−18.4\n\n\nRockies\n$139.2M\n58\n−20.3\n\n\n\n\nThe Brewers and Rays won far more than their payrolls would predict. The Angels and Giants show the other side: spending above the floor guarantees nothing.\nStill, money did not hurt. Teams over the proposed cap averaged 87.6 wins, compared with 80.0 for teams under the floor and 76.8 for those in between.\nThe playoffs tell a slightly different story than the correlation. Six of the eight teams above the proposed cap made the postseason, compared with four of the 12 teams below the floor and only two of the 10 in between. Spending may not explain most of the standings, but the biggest spenders still reached October far more often.\nCost per win makes the contrast clear. The Rays paid about $1.2 million in payroll for each win and the Brewers about $1.5 million, while the Dodgers paid $4.3 million and the Mets $4.9 million."
+  },
+  {
+    "objectID": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#is-baseball-already-the-king-of-parity",
+    "href": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#is-baseball-already-the-king-of-parity",
+    "title": "The Fight for Baseball’s Future: Understanding MLB’s Salary Cap Battle",
+    "section": "4. Is Baseball Already the King of Parity?",
+    "text": "4. Is Baseball Already the King of Parity?\nA cap and floor would squeeze the gap between the highest and lowest payrolls from $348.7 million to $78 million. The big promise behind that squeeze is parity. So I looked at 25 years of champions to see how baseball stacks up against the three leagues that already have some form of cap.\n\n# champs: each league's champions, 2002-2026, oldest first\nfor league, names in champs.items():\n    s = pd.Series(names.split(\",\"))\n    print(league,\n          s.nunique(),                  # different champions\n          int((s == s.shift()).sum()))  # back-to-back titles\n\n\n\n\n\n\n\n\n\n\n\n\nLeague\nSeasons Won\nDifferent Champions\nMost Titles\nBack-to-Back Titles\n\n\n\n\nMLB\n25\n16\nRed Sox (4)\n1\n\n\nNHL\n24\n14\nBlackhawks, Lightning, Penguins (3)\n3\n\n\nNFL\n25\n13\nPatriots (6)\n2\n\n\nNBA\n25\n13\nLakers, Spurs, Warriors (4)\n3\n\n\n\n\n\n\n\n\nDifferent champions in MLB, NFL, NBA and NHL from 2002 to 2026.\n\n\nFigure 3. Different champions in each league, 2002 to 2026. The NHL had no 2005 champion.\n\nBaseball, the one league here without a cap, crowned the most different champions. It also had the fewest repeats: the only back-to-back winner was the Dodgers in 2024 and 2025. Then the 2026 Brewers won their first World Series ever, with a payroll below the proposed floor.\nThe NFL has a hard cap and still gave us 25 years of the Patriots and then the Chiefs. Caps can spread out spending, but great quarterbacks and great front offices keep winning."
+  },
+  {
+    "objectID": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#who-benefits-and-who-loses",
+    "href": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#who-benefits-and-who-loses",
+    "title": "The Fight for Baseball’s Future: Understanding MLB’s Salary Cap Battle",
+    "section": "5. Who Benefits and Who Loses?",
+    "text": "5. Who Benefits and Who Loses?\n\n\n\n\nTarik Skubal pitching for the Detroit Tigers.\n\n\n\nStart with Tarik Skubal. He agreed to a nine-year, $450 million contract with the Mets this offseason. Under MLB’s proposal, the most he could have gotten was about $214 million over five years.\nSo stars have the most obvious reason to hate this, but your average player has more to think about. The minimum salary would jump from $780,000 to $1 million, and the floor would force 12 teams to find more money to spend. The union still isn’t buying it, arguing that players as a group would end up with a smaller share than they get now.\nFor the Dodgers and Mets, the days of solving a problem with a bigger check would be over. Fans of the Marlins and Guardians would finally see their owners forced to spend. I’d hold off on the parade, though. A team that has to add $90 million by a deadline is a team that might hand a 34-year-old reliever a massive contract that everyone regrets come early June."
+  },
+  {
+    "objectID": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#what-the-numbers-dont-tell-us",
+    "href": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#what-the-numbers-dont-tell-us",
+    "title": "The Fight for Baseball’s Future: Understanding MLB’s Salary Cap Battle",
+    "section": "6. What the Numbers Don’t Tell Us",
+    "text": "6. What the Numbers Don’t Tell Us\nTake the 2026 Tigers. They outscored their opponents by 71 runs, spent $234.3 million, and still finished 76–86. On paper, that’s a pretty expensive way to have a losing season. But payroll only tells part of the story. It doesn’t account for injuries, games lost in the final innings, or the young player making close to the league minimum who suddenly becomes one of the best players on the roster. It also treats every dollar the same, whether it went toward a star who delivered or a big contract that never really worked out.\nAnd there’s another wrinkle worth keeping in mind: these teams were built without a salary cap. Front offices weren’t making decisions around a $258.2 million ceiling or a $180.2 million floor. If those rules change, the way teams approach roster construction will change with them. Some organizations might shift more money toward player development, others could get creative with contract structures, and a few will probably start looking for loopholes before the ink is dry."
+  },
+  {
+    "objectID": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#final-thoughts",
+    "href": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#final-thoughts",
+    "title": "The Fight for Baseball’s Future: Understanding MLB’s Salary Cap Battle",
+    "section": "Final Thoughts",
+    "text": "Final Thoughts\nBehind the debate over fairness is a fight over revenue. MLB wants to split it 50/50 with the players and pair that split with a cap and floor. The union says players currently receive more than 55% and would end up with less. For owners, a cap limits their largest expense, and the floor is what they offer in return. Based on 2026 payrolls, getting every team inside the range would add about $144 million in spending, but the long-term value depends on how those limits grow and what counts as revenue.\nMoney on the field tells its own story. The Mets spent $359.5 million and won 74 games. The Brewers spent $204.8 million less, won 103, and then won the World Series. Still, six of the eight teams over the proposed cap made the playoffs, compared with four of the 12 under the floor. Money might not buy wins as reliably as some fans believe, but it does buy room to be wrong. The Dodgers can miss on an expensive contract and simply pay for another solution. A team spending a third as much may not get the same chance.\nThat is why I would judge any deal by what it does for parity. Baseball already has a strong case here: 16 different teams won the World Series from 2002 to 2026, more than the number of champions in the NFL, NBA, or NHL over that stretch. A cap would rein in the biggest spenders, and a floor would push quiet owners to invest. Player development, scouting, and smart front-office decisions would still matter just as much. Baseball needs spending rules that give them a fair shot at doing it, and owners across the league who are willing to try."
+  },
+  {
+    "objectID": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#sources-appendix",
+    "href": "posts/The-Fight-For-Baseballs-Future-Breaking-Down-MLBs-Salary-Cap-Battle/index.html#sources-appendix",
+    "title": "The Fight for Baseball’s Future: Understanding MLB’s Salary Cap Battle",
+    "section": "Sources & Appendix",
+    "text": "Sources & Appendix\n\nData & Sources\n\nPro Baseball Business — Payroll vs. MLB’s proposed 2028 cap and floor — 2026 CBT payrolls, via Spotrac\nMLBAnalytic — The 2026 MLB Regular Season, By the Numbers — Team records and postseason qualifiers\nMLB.com — Without agreement on new CBA, MLB commences lockout — Salary cap and floor proposal\nThe Washington Post — MLB has locked out its players while they fight over a salary cap — Minimum salary and union position\n\n\n\nStatistical Definitions\n\nCBT Payroll: Player contracts counted at average annual value, plus player benefits.\nSalary Cap: The maximum payroll a team could carry under the proposal.\nSalary Floor: The minimum payroll a team would be required to carry.\nCorrelation (r): A measure from −1 to 1 of how closely two variables move together in a straight line.\nR²: The share of the differences in wins that is explained by payroll.\nWins vs. Expected: Actual wins minus the wins predicted by the line of best fit.\n\n\nJoey Ran the Stats explores baseball through data, statistics, and analysis. The complete code accompanying this article is available on GitHub."
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Joey Ran the Stats",
     "section": "",
-    "text": "Inside Pete Crow-Armstrong’s MVP Transformation\n\n\n\nPlayer Analysis\n\nBaseball Analytics\n\nChicago Cubs\n\n\n\n\n\n\n\n\n\n\n\nNov 27, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome!\n\n\n\nIntro\n\n\n\n\n\n\n\n\n\n\n\nNov 19, 2026\n\n\n\n\n\nNo matching items"
+    "text": "The Fight for Baseball’s Future: Understanding MLB’s Salary Cap Battle\n\n\n\nBaseball Analytics\n\nMLB\n\nBaseball Economics\n\n\n\n\n\n\n\n\n\n\n\nDec 14, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nInside Pete Crow-Armstrong’s MVP Transformation\n\n\n\nPlayer Analysis\n\nBaseball Analytics\n\nChicago Cubs\n\n\n\n\n\n\n\n\n\n\n\nNov 27, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome!\n\n\n\nIntro\n\n\n\n\n\n\n\n\n\n\n\nNov 19, 2026\n\n\n\n\n\nNo matching items"
   }
 ]
